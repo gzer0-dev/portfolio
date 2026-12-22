@@ -120,6 +120,9 @@ th { width: 10em; }
 .links { border-top: 2px solid var(--ink); }
 .links li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 24px; border-bottom: 1px solid var(--line); padding-block: 14px; }
 .links a { font-weight: 700; }
+.talks { border-top: 2px solid var(--ink); }
+.talks li { border-bottom: 1px solid var(--line); padding-block: 22px 26px; }
+.talks p:not(.meta) { max-width: 40em; margin-top: 8px; }
 footer { padding-block: 72px 32px; font-size: .9rem; color: var(--ink-soft); }
 
 @media (max-width: 800px) {
