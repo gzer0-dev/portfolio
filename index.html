@@ -1,273 +1,234 @@
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Go Itayama — Test Automation Engineer</title>
-  <meta name="description" content="テスト自動化エンジニア Go Itayama のポートフォリオ。25本以上のWebゲーム・アプリを企画から公開まで個人開発。機械検証・TDDを軸にした開発文化が強みです。">
-
-  <meta property="og:title" content="Go Itayama — Portfolio">
-  <meta property="og:description" content="テスト自動化 × 個人開発で25本以上を公開。機械検証・TDDを軸にしたポートフォリオ。">
+  <title>Go Itayama｜テスト自動化エンジニア</title>
+  <meta name="description" content="テスト自動化エンジニア Go Itayama のポートフォリオ。自作のゲームやアプリを検査して見つけた不具合の実例と、公開中の作品、保有資格を載せています。">
+  <meta property="og:title" content="Go Itayama｜テスト自動化エンジニア">
+  <meta property="og:description" content="自作のゲームやアプリを検査して見つけた不具合の実例と、公開中の作品。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gzer0-dev.github.io/portfolio/">
-  <meta name="twitter:card" content="summary">
-
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <meta property="og:image" content="https://gzer0-dev.github.io/portfolio/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/script.js" defer></script>
 </head>
-
 <body>
+  <a class="skip" href="#main">本文へ移動</a>
   <header class="site-header">
-    <nav class="container nav">
-      <a class="brand" href="#top" title="$ whoami"><span class="brand-mark">&gt;_</span> <span id="brand-name">Go Itayama</span></a>
-      <div class="nav-links">
-        <a href="#works">Works</a>
-        <a href="#practice">Practice</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-        <button id="theme-toggle" type="button" aria-label="テーマ切り替え">◐</button>
-      </div>
+    <nav class="wrap" aria-label="ページ内">
+      <a href="#bugs">不具合の実例</a>
+      <a href="#works">作品</a>
+      <a href="#tools">技術</a>
+      <a href="#certs">資格</a>
+      <a href="#links">リンク</a>
     </nav>
   </header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero container">
-      <div class="hero-text">
-        <p class="eyebrow">Test Automation Engineer / Indie Developer</p>
-        <h1>品質を<span class="accent">機械で証明</span>しながら、<br>作って、出す。</h1>
-        <p class="lead">
-          テスト自動化エンジニアとして働きながら、個人開発で
-          <strong>25本以上のWebゲーム・アプリを企画からリリースまで一人で完遂</strong>してきました。
-          ただ作るだけでなく、「レベルが必ず解けることのBFS証明」「決定論シミュレーションによるバランス検証」など、
-          <strong>品質を自動テストで保証してから出荷する</strong>のが私の開発スタイルです。
-        </p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#works">作品を見る</a>
-          <a class="btn ghost" href="https://github.com/gzer0-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+  <main id="main">
+    <section class="intro wrap">
+      <div class="intro-text">
+        <div>
+          <h1>Go Itayama</h1>
+          <p class="role">テスト自動化エンジニア</p>
         </div>
+        <p>仕事ではテストの自動化を、個人ではゲームと学習アプリの開発をしています。作った物は自分で検査し、見つけた不具合と直し方を記事にしています。</p>
       </div>
-
-      <div class="code-card">
-        <div class="code-card-bar">
-          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-          <span class="code-card-title">portfolio.py</span>
-          <button id="run-btn" type="button" title="portfolio.py を実行">▶ Run</button>
-        </div>
-<pre><code><span class="kw">class</span> <span class="cls">Engineer</span>:
-    name     = <span class="str">"Go Itayama"</span>
-    role     = <span class="str">"Test Automation Engineer"</span>
-    shipped  = <span class="num">25</span>  <span class="cm"># web games &amp; apps, solo</span>
-    policy   = [
-        <span class="str">"prove it with tests"</span>,
-        <span class="str">"ship small, ship often"</span>,
-    ]
-
-<span class="kw">assert</span> Engineer.shipped &gt; <span class="num">0</span>  <span class="cm"># always verified ✅</span></code></pre>
-        <pre id="run-output" class="run-output" aria-live="polite" hidden></pre>
-      </div>
-    </section>
-
-    <!-- Stats -->
-    <section class="stats container reveal">
-      <div class="stat"><span class="stat-num" data-count="25" data-suffix="+">25+</span><span class="stat-label">個人開発で公開した<br>Webゲーム・アプリ</span></div>
-      <div class="stat"><span class="stat-num" data-count="180" data-suffix="+">180+</span><span class="stat-label">1プロジェクトあたりの<br>最大自動テスト数</span></div>
-      <div class="stat"><span class="stat-num" data-count="6" data-suffix="">6</span><span class="stat-label">実戦投入している言語<br>(TS / Python / GDScript / Dart / C# / Rust)</span></div>
-      <div class="stat"><span class="stat-num" data-count="100" data-suffix="%">100%</span><span class="stat-label">公開前に機械検証を<br>通したプロジェクト</span></div>
-    </section>
-
-    <!-- Works -->
-    <section id="works" class="section container">
-      <h2><span class="section-no">01</span> Selected Works</h2>
-      <p class="section-desc">すべて企画・設計・実装・アセット・検証・デプロイまで一人で担当。ブラウザでそのまま遊べます。</p>
-
-      <div class="cards">
-        <article class="card reveal">
-          <div class="card-head">
-            <h3>マモニワ!!</h3><span class="badge">PixiJS / TypeScript</span>
-          </div>
-          <p>防衛×食物連鎖のビオトープシミュレーション。生態系の捕食関係をデータ駆動で設計し、章キャンペーン・図鑑・日英対応まで実装。Tauri によるデスクトップ(Steam)版も構築。</p>
-          <ul class="tags"><li>生態系シミュ</li><li>Tauri</li><li>i18n</li></ul>
-          <a class="card-link" href="https://mamo-niwa.pages.dev/" target="_blank" rel="noopener noreferrer">遊んでみる →</a>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-head">
-            <h3>コトダマ</h3><span class="badge">PixiJS / TypeScript</span>
-          </div>
-          <p>動詞を持ち替えて解くグリッドパズル。<strong>全ステージの可解性をBFSソルバーで証明</strong>してから収録。デイリーパズルも生成時に自動検証され、解けない問題は出荷されない仕組み。</p>
-          <ul class="tags"><li>BFSソルバー</li><li>デイリー生成</li></ul>
-          <a class="card-link" href="https://kotodama-puzzle.pages.dev/" target="_blank" rel="noopener noreferrer">遊んでみる →</a>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-head">
-            <h3>ケロホップ</h3><span class="badge">three.js / TypeScript</span>
-          </div>
-          <p>Crossy Road系の3Dアクション。3Dモデルはすべてコードによるプロシージャル生成で、外部アセット不使用。レーン生成は常に前進可能であることを検証済み。</p>
-          <ul class="tags"><li>3D</li><li>プロシージャルモデル</li></ul>
-          <a class="card-link" href="https://kero-hop.pages.dev/" target="_blank" rel="noopener noreferrer">遊んでみる →</a>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-head">
-            <h3>バイタマ</h3><span class="badge">自前物理 / TypeScript</span>
-          </div>
-          <p>パチンコ×ローグライクスコアアタック。<strong>固定タイムステップの物理エンジンを自作</strong>し、同じシードなら全プレイヤーで同一結果になる決定論デイリーチャレンジを実現。</p>
-          <ul class="tags"><li>決定論物理</li><li>自作エンジン</li></ul>
-          <a class="card-link" href="https://bai-tama.pages.dev/" target="_blank" rel="noopener noreferrer">遊んでみる →</a>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-head">
-            <h3>資格試験対策PWA群</h3><span class="badge">Next.js / React</span>
-          </div>
-          <p>簿記2級・3級、宅建、危険物乙4など6アプリを共通テンプレートから量産。設定ファイル+問題JSONだけで新アプリが完成する構成にし、データ整合性チェックもCIに組込み。</p>
-          <ul class="tags"><li>PWA</li><li>テンプレート設計</li></ul>
-          <a class="card-link" href="https://boki3-drill.pages.dev/" target="_blank" rel="noopener noreferrer">簿記3級ドリルを見る →</a>
-        </article>
-      </div>
-
-      <p class="more-link reveal">全作品は <a href="https://bayfront-arcade.pages.dev/" target="_blank" rel="noopener noreferrer">Bayfront Arcade（ポータルサイト）</a> にまとめています。Godot / Unity / Flutter でのSteam・モバイル向け開発も進行中です。</p>
-    </section>
-
-    <!-- Practice -->
-    <section id="practice" class="section container alt">
-      <h2><span class="section-no">02</span> Engineering Practice</h2>
-      <p class="section-desc">「動いているように見える」ではなく「動くことが証明されている」状態で出荷するための開発規律です。</p>
-
-      <div class="practice-grid">
-        <div class="practice reveal">
-          <h3>🧪 テストファースト (TDD)</h3>
-          <p>Red → Green → Refactor を厳守。失敗するテストなしにプロダクションコードを書きません。構造的変更と振る舞いの変更をコミットで分離する Tidy First も実践しています。</p>
-        </div>
-        <div class="practice reveal">
-          <h3>🔐 可解性・バランスの機械証明</h3>
-          <p>パズルの可解性はBFSソルバーで、ゲームバランスは数千回のボットシミュレーションで検証。「正確に解くほうが雑にやるより強い」といった設計意図そのものをテストとして固定します。</p>
-        </div>
-        <div class="practice reveal">
-          <h3>🔁 決定論とシード管理</h3>
-          <p>物理・乱数・アセット生成をシード決定論で構築し、同一入力→同一出力を保証。バグ再現・デイリーチャレンジ・生成AIのバイト一致検証まで、決定論を品質基盤として使います。</p>
-        </div>
-        <div class="practice reveal">
-          <h3>🚦 検証ラダー</h3>
-          <p>Static（存在・スタブ検出）→ Command（テスト・ビルド）→ Behavioral（実URL・実操作）→ Human の4段階で、到達可能な最強の検証ティアを常に選択。「入力→状態遷移」を検証するUI進行テストでソフトロックを機械検出します。</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="section container">
-      <h2><span class="section-no">03</span> Skills</h2>
-
-      <div class="skill-groups">
-        <div class="skill-group reveal">
-          <h3>Languages</h3>
-          <ul class="chips">
-            <li tabindex="0" data-tip="Webゲーム量産の主力言語。PixiJS / three.js 作品を strict 設定で20本以上開発">TypeScript</li>
-            <li tabindex="0" data-tip="テスト自動化とアセット生成ツールチェーンの常用言語">Python</li>
-            <li tabindex="0" data-tip="Godot 4 製の Steam 向け新作（配合RPG・タワーディフェンスなど）で使用">GDScript</li>
-            <li tabindex="0" data-tip="Flutter 製のハイパーカジュアルゲームとモバイルアプリで使用">Dart</li>
-            <li tabindex="0" data-tip="Unity 製の Steam 向け新作で使用。Mac / Windows 両ビルド対応">C#</li>
-            <li tabindex="0" data-tip="自作シークレットマネージャーなど CLI ツール開発で使用">Rust</li>
-            <li tabindex="0" data-tip="ビルド不要の静的サイトやアクセス計測スクリプトで使用（このサイトも）">JavaScript</li>
+      <figure class="intro-figure">
+        <svg class="board" viewBox="0 0 384 320" role="img" aria-labelledby="board-title board-desc"><title id="board-title">パズルの1面で、2つの解き方を比べた図</title><desc id="board-desc">赤いボットはすぐ下の「跳」の玉を拾い、その1手で解けなくなる。青い線は右から回り込み、12手で旗に着く最短の道。</desc><rect class="floor" x="32" y="32" width="64" height="64"/><rect class="floor" x="32" y="96" width="64" height="64"/><rect class="floor" x="96" y="96" width="64" height="64"/><rect class="floor" x="224" y="96" width="64" height="64"/><rect class="floor" x="288" y="96" width="64" height="64"/><rect class="floor" x="96" y="160" width="64" height="64"/><rect class="floor" x="160" y="160" width="64" height="64"/><rect class="floor" x="224" y="160" width="64" height="64"/><rect class="floor" x="288" y="160" width="64" height="64"/><rect class="floor" x="32" y="224" width="64" height="64"/><rect class="floor" x="96" y="224" width="64" height="64"/><rect class="floor" x="160" y="224" width="64" height="64"/><rect class="floor" x="224" y="224" width="64" height="64"/><rect class="floor" x="288" y="224" width="64" height="64"/><path class="line-ok" d="M266 128L336 128L336 274L192 274L192 262L244 262L244 218L256 218L256 248L128 248L128 128L64 128L64 90"/><path class="line-ng" d="M248 136V168"/><path class="line-ng" d="M239 155l9 13 9-13"/><path class="flag" d="M55 84v-40l24 10-24 10"/><circle class="start" cx="256" cy="128" r="9"/><circle class="hole" cx="128" cy="192" r="21"/><circle class="orb" cx="256" cy="192" r="19"/><text class="orb-t" x="256" y="198">跳</text><rect class="box" x="108" y="236" width="40" height="40"/><path class="box-x" d="M108 236l40 40m0-40l-40 40"/><circle class="orb" cx="192" cy="256" r="19"/><text class="orb-t" x="192" y="262">引</text></svg>
+        <figcaption>
+          <p>自作のパズル<a href="https://kotodama-puzzle.pages.dev/">Kotodama</a>の1面です。全42面について、解けることと最短の手数を自動テストで確かめています。</p>
+          <ul class="key">
+            <li class="ng">近い玉から拾うボット。最初の1手で、もう解けない</li>
+            <li class="ok">探索で求めた最短の道。12手で旗に着く</li>
           </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Game / Frontend</h3>
-          <ul class="chips">
-            <li tabindex="0" data-tip="2D Webゲームの主力レンダラ。v8 を20本以上で実戦投入">PixiJS</li>
-            <li tabindex="0" data-tip="3D作品で使用。3Dモデルをコードで生成するプロシージャル手法も">three.js</li>
-            <li tabindex="0" data-tip="Steam 向けデスクトップゲームのメインエンジン。GUT でのテストも運用">Godot 4</li>
-            <li tabindex="0" data-tip="Steam 向け新作で使用。自動テスト36件+両OSビルドを実機確認">Unity</li>
-            <li tabindex="0" data-tip="モバイル向けハイパーカジュアルゲームのモノレポ量産で使用">Flutter / Flame</li>
-            <li tabindex="0" data-tip="資格試験対策PWAを静的書き出しで6アプリ量産">Next.js / React</li>
-            <li tabindex="0" data-tip="オフライン対応・ホーム画面追加まで含めた設計を全Webアプリで標準化">PWA</li>
-            <li tabindex="0" data-tip="Webゲームのデスクトップ（Steam）版化に使用">Tauri</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Quality / Automation</h3>
-          <ul class="chips">
-            <li tabindex="0" data-tip="全Webプロジェクトのユニットテスト標準。最大180件超を運用">Vitest</li>
-            <li tabindex="0" data-tip="実ブラウザでのUI進行テストとスクリーンショット自動化">Playwright</li>
-            <li tabindex="0" data-tip="Red → Green → Refactor を厳守。失敗するテストなしにコードを書かない">TDD</li>
-            <li tabindex="0" data-tip="push ごとにテスト・ビルド・データ整合性チェックを自動実行">CI (GitHub Actions)</li>
-            <li tabindex="0" data-tip="数千回の自動プレイでゲームバランスと戦略優位性を統計検証">ボットシミュレーション</li>
-            <li tabindex="0" data-tip="パズルの可解性や図鑑の到達性を探索アルゴリズムで機械証明">BFSソルバー検証</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Infra / Tools</h3>
-          <ul class="chips">
-            <li tabindex="0" data-tip="全Web作品のホスティング + Workers で自前アクセス計測基盤を構築">Cloudflare Pages / Workers</li>
-            <li tabindex="0" data-tip="全Webプロジェクトの標準ビルドツール">Vite</li>
-            <li tabindex="0" data-tip="issue 駆動開発・テンプレートリポジトリ運用・CI 連携">Git / GitHub</li>
-            <li tabindex="0" data-tip="ローカル生成AIでゲームアセットを量産。seed 固定でバイト一致の再現性を実証">ComfyUI + SDXL（ローカル生成AI）</li>
-            <li tabindex="0" data-tip="Python プロジェクトの標準パッケージマネージャ">uv</li>
-          </ul>
-        </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="bugs" class="section wrap">
+      <div class="section-head">
+        <h2>検査で見つけた不具合</h2>
+        <p>自分の作品で実際に起きたことです。直したあとは、同じ不具合を見つけるテストを残しています。</p>
       </div>
 
-      <div class="certs reveal">
-        <h3 class="certs-title">Certifications</h3>
-        <ul class="cert-list">
-          <li class="cert">
-            <span class="cert-year">2026</span>
-            <span class="cert-name">色彩検定 3級</span>
-          </li>
-          <li class="cert">
-            <span class="cert-year">2025</span>
-            <span class="cert-name">JSTQB認定テスト技術者資格 Advanced Level — テストアナリスト</span>
-          </li>
-          <li class="cert">
-            <span class="cert-year">2021</span>
-            <span class="cert-name">応用情報技術者試験</span>
-          </li>
-          <li class="cert">
-            <span class="cert-year">2021</span>
-            <span class="cert-name">ウェブデザイン技能検定 2級（国家検定）</span>
-          </li>
-          <li class="cert">
-            <span class="cert-year">2019</span>
-            <span class="cert-name">JCSQE認定 初級ソフトウェア品質技術者</span>
-          </li>
-          <li class="cert">
-            <span class="cert-year">2018</span>
-            <span class="cert-name">Python3 エンジニア認定基礎試験</span>
-          </li>
-          <li class="cert">
-            <span class="cert-year">2018</span>
-            <span class="cert-name">情報セキュリティマネジメント試験</span>
-          </li>
-          <li class="cert">
-            <span class="cert-year">2018</span>
-            <span class="cert-name">JSTQB認定テスト技術者資格 Foundation Level</span>
-          </li>
-        </ul>
+      <article class="case">
+        <figure class="case-figure">
+          <div class="bench">
+            <p class="bench-score"><b>16</b>/16<span>精度テストの表示</span></p>
+            <ul class="bench-cells" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>
+            <dl><div><dt>AIが答えた</dt><dd>0</dd></div><div class="is-ng"><dt>予備の判定が答えた</dt><dd>16</dd></div></dl>
+          </div>
+        </figure>
+        <div class="case-body">
+          <h3>AIが1文も答えていないのに、精度テストは満点だった</h3>
+          <dl>
+            <dt>起きたこと</dt>
+            <dd>日本語の指示をローカルLLMに読ませる機能で、プロンプトが長さの上限を超え、すべての入力が予備のキーワード判定に回っていました。</dd>
+            <dt>見逃した理由</dt>
+            <dd>テストの正解も、同じキーワード判定で作っていました。同じ判定どうしを比べていたので、必ず一致します。</dd>
+            <dt>直し方</dt>
+            <dd>どちらが答えたかを記録し、予備に回った答えが1件でもあればテストを失敗にしました。</dd>
+          </dl>
+          <p><a class="read" href="https://zenn.dev/gzer0/articles/local-llm-fallback-hides-context-overflow">記事「ローカルLLMが1文も答えていないのに、精度テストは満点だった」</a></p>
+        </div>
+      </article>
+
+      <article class="case">
+        <figure class="case-figure">
+          <svg viewBox="0 0 400 260" role="img" aria-label="方向キーでたどれるボタンは線でつながり、説明の出るアイコンだけがどこからもつながっていない図">
+            <g class="wire"><path d="M80 66H200H320M80 66V194H200M320 66V194H200"/></g>
+            <g class="node"><rect x="38" y="44" width="84" height="44"/><rect x="158" y="44" width="84" height="44"/><rect x="278" y="44" width="84" height="44"/><rect x="38" y="172" width="84" height="44"/><rect x="278" y="172" width="84" height="44"/><rect x="158" y="172" width="84" height="44"/></g>
+            <g class="node-t"><text x="80" y="71">開始</text><text x="200" y="71">持ち物</text><text x="320" y="71">設定</text><text x="80" y="199">戻る</text><text x="200" y="199">決定</text><text x="320" y="199">次へ</text></g>
+            <circle class="lost" cx="200" cy="130" r="21"/><text class="lost-t" x="200" y="136">?</text><text class="lost-l" x="232" y="135">届かない</text>
+          </svg>
+        </figure>
+        <div class="case-body">
+          <h3>ゲームパッドでは読めない説明が残っていた</h3>
+          <dl>
+            <dt>起きたこと</dt>
+            <dd>Steamの審査で、マウスを乗せたときにしか出ない説明を1か所指摘されました。同じ作りの画面はほかにもありました。</dd>
+            <dt>調べ方</dt>
+            <dd>方向キーで動ける先を幅優先探索でたどり、届かないボタンと説明を全画面で洗い出すテストを作りました。調べられなかった画面があれば、それも失敗として報告します。</dd>
+            <dt>見つかったもの</dt>
+            <dd>所持アイテム、経験値、難易度の説明も、マウスでしか読めませんでした。方向キーで届かないボタンなども含めて、4種類の問題が見つかりました。</dd>
+          </dl>
+          <p><a class="read" href="https://zenn.dev/gzer0/articles/godot-gamepad-reachability-audit">記事「Godotでゲームパッドだけで全画面を操作できるかをテストで調べる」</a></p>
+        </div>
+      </article>
+
+      <article class="case">
+        <figure class="case-figure">
+          <div class="loops">
+            <div><p>テスト用のボット</p><ol><li>負ける</li><li>体力を初期値に戻す</li><li>次の挑戦へ進める</li></ol></div>
+            <div class="is-ng"><p>実際のプレイヤー</p><ol><li>負ける</li><li>体力が0のまま残る</li><li>始まってすぐ負ける</li></ol></div>
+          </div>
+        </figure>
+        <div class="case-body">
+          <h3>一度負けると、二度と勝てなくなっていた</h3>
+          <dl>
+            <dt>起きたこと</dt>
+            <dd>体力を戻す処理がゲームのどこからも呼ばれておらず、負けた後は何度挑んでも進めなくなっていました。</dd>
+            <dt>見逃した理由</dt>
+            <dd>テスト用のボットが、挑戦のたびに自分で体力を初期値に戻していました。</dd>
+            <dt>直し方</dt>
+            <dd>ゲーム側に体力を戻す処理を入れ、ボットの初期化を外しました。足したテストは、修正を外すと落ちることまで確かめています。</dd>
+          </dl>
+          <p><a class="read" href="https://zenn.dev/gzer0/articles/real-play-save-fixtures-for-ai-tests">記事「テストの前提を『実際に遊んで撮ったセーブ』に替えたら、撮影ボットがソフトロックを見つけた」</a></p>
+        </div>
+      </article>
+
+      <p class="note">実装にはAIエージェント（Claude Code）を使っています。1件目と3件目のように、テストの作り方のせいで不具合が隠れることもあるので、テストが何を確かめているかも調べています。</p>
+    </section>
+
+    <section id="works" class="section wrap">
+      <div class="section-head">
+        <h2>作品</h2>
+        <p>ゲームと資格アプリは、個人の屋号<a href="https://bayfront-soft.jp/">Bayfront Software</a>で公開しています。</p>
+      </div>
+
+      <article class="feature">
+        <a class="shot" href="https://gzer0-dev.github.io/formal-methods-explorer/" tabindex="-1" aria-hidden="true"><img src="assets/img/formal-methods.webp" width="1400" height="941" alt="" loading="lazy"></a>
+        <div>
+          <h3><a href="https://gzer0-dev.github.io/formal-methods-explorer/">形式手法のしくみ</a></h3>
+          <p>テストで見つけにくい並行処理の不具合を、モデル検査などで見つける流れを学べるサイトです。図は1ステップずつ動き、日本語と英語で読めます。</p>
+          <p>図に出る状態数や反例は、ページ内の小さなモデル検査器が計算しています。一部のモデルはTLA+、Alloy、CSPでも書き、結果が合わなければ公開されないようにCIで照合しています。</p>
+          <p><a href="https://github.com/gzer0-dev/formal-methods-explorer">GitHubのソースコード</a></p>
+        </div>
+      </article>
+
+      <div class="steam">
+        <article>
+          <a class="shot" href="https://store.steampowered.com/app/5360420/" tabindex="-1" aria-hidden="true"><img src="assets/img/togishi.webp" width="920" height="430" alt="" loading="lazy"></a>
+          <h3><a href="https://store.steampowered.com/app/5360420/">研ぎ師</a></h3>
+          <p class="meta">Steam、2026年12月発売。Unreal Engine 5</p>
+          <p>錆びた刀を研いで、下に眠る刃文を出すゲームです。研ぐほど刀身は痩せるので、どこで止めるかを自分で決めます。</p>
+        </article>
+        <article>
+          <a class="shot" href="https://store.steampowered.com/app/5459220/" tabindex="-1" aria-hidden="true"><img src="assets/img/rokumen-shu.webp" width="920" height="430" alt="" loading="lazy"></a>
+          <h3><a href="https://store.steampowered.com/app/5459220/">六面衆</a></h3>
+          <p class="meta">Steam、2026年11月発売。Godot 4</p>
+          <p>仲間が全員サイコロのオートバトルRPGです。並び順と面の入れ替えを決めたら、あとは自動で進む戦いを見守ります。</p>
+        </article>
+      </div>
+
+      <div class="rows">
+        <article class="row">
+          <div>
+            <h3><a href="https://bayfront-arcade.pages.dev/">Webゲーム</a></h3>
+            <p class="meta">TypeScript、PixiJS、three.js</p>
+            <p>ブラウザで遊べる22本を公開しています。画面は<a href="https://kotodama-puzzle.pages.dev/">Kotodama</a>、<a href="https://kero-hop.pages.dev/">Rain Frog</a>、<a href="https://bai-tama.pages.dev/">Pegfall</a>です。</p>
+          </div>
+          <div class="phones"><img src="assets/img/kotodama.webp" width="520" height="1040" alt="Kotodamaのタイトル画面" loading="lazy"><img src="assets/img/rain-frog.webp" width="520" height="1040" alt="Rain Frogのタイトル画面" loading="lazy"><img src="assets/img/pegfall.webp" width="520" height="1040" alt="Pegfallのタイトル画面" loading="lazy"></div>
+        </article>
+        <article class="row">
+          <div>
+            <h3><a href="https://bayfront-soft.jp/#learning">資格試験の学習アプリ</a></h3>
+            <p class="meta">Next.js、React、PWA</p>
+            <p>宅建や簿記など17本を、1つのテンプレートから作っています。試験の定義と問題のデータを差し替えると、演習と模擬試験がそろいます。</p>
+            <p>JSTQBテストマネジメント向けのアプリには、<a href="https://jstqb-tm-trainer.bayfront-soft.jp/learn/">動く図で学ぶ教材</a>も付けました。</p>
+          </div>
+          <div class="wide"><img src="assets/img/test-management.webp" width="1400" height="941" alt="テストマネジメントの教材。テスト計画書から進捗の記録までの流れが図になっている" loading="lazy"></div>
+        </article>
+        <article class="row">
+          <div>
+            <h3><a href="https://github.com/Bayfront-Software/vlt">vlt</a></h3>
+            <p class="meta">Rust、macOSのCLI、オープンソース</p>
+            <p>APIキーを暗号化して手元に保管し、コマンドの実行時にだけ渡すツールです。コマンドの出力に秘密が出たときは、伏せ字に置き換えます。</p>
+            <p><a href="https://zenn.dev/gzer0/articles/vlt-local-secret-manager">作った理由と使い方の記事</a></p>
+          </div>
+          <pre class="cmd" tabindex="0"><code>brew install bayfront-software/tap/vlt</code></pre>
+        </article>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="section container alt">
-      <h2><span class="section-no">04</span> Contact</h2>
-      <div class="contact-links reveal">
-        <a class="btn primary" href="https://github.com/gzer0-dev" target="_blank" rel="noopener noreferrer">GitHub — gzer0-dev</a>
-        <a class="btn ghost" href="https://bayfront-arcade.pages.dev/" target="_blank" rel="noopener noreferrer">作品ポータル — Bayfront Arcade</a>
-      </div>
+    <section id="tools" class="section wrap split">
+      <h2>技術</h2>
+      <table>
+        <tbody>
+          <tr><th scope="row">テスト</th><td>Vitest、Playwright、GitHub Actions、ボットによる自動プレイ</td></tr>
+          <tr><th scope="row">形式手法</th><td>TLA+（TLC）、Alloy、CSP（ProB）</td></tr>
+          <tr><th scope="row">Web</th><td>TypeScript、React、Next.js、PixiJS、three.js、Cloudflare</td></tr>
+          <tr><th scope="row">ゲームエンジン</th><td>Godot（GDScript）、Unreal Engine（C++）、Unity（C#）、Flutter（Dart）</td></tr>
+          <tr><th scope="row">ツール開発</th><td>Python、Rust</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="certs" class="section wrap split">
+      <h2>資格</h2>
+      <table>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="3">テスト・品質</th><td>JSTQB認定テスト技術者資格 Advanced Level テストアナリスト</td><td class="year">2025</td></tr>
+          <tr><td>JCSQE認定 初級ソフトウェア品質技術者</td><td class="year">2019</td></tr>
+          <tr><td>JSTQB認定テスト技術者資格 Foundation Level</td><td class="year">2018</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="3">情報処理・開発</th><td>応用情報技術者試験</td><td class="year">2021</td></tr>
+          <tr><td>情報セキュリティマネジメント試験</td><td class="year">2018</td></tr>
+          <tr><td>Python 3 エンジニア認定基礎試験</td><td class="year">2018</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="2">デザイン</th><td>色彩検定 3級</td><td class="year">2026</td></tr>
+          <tr><td>ウェブデザイン技能検定 2級（国家検定）</td><td class="year">2021</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="links" class="section wrap split">
+      <h2>リンク</h2>
+      <ul class="links">
+        <li><a href="https://github.com/gzer0-dev">GitHub</a><span>ソースコード</span></li>
+        <li><a href="https://zenn.dev/gzer0">Zenn</a><span>技術記事</span></li>
+        <li><a href="https://bayfront-soft.jp/">Bayfront Software</a><span>個人開発の作品</span></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p class="container">© 2026 Go Itayama — Built with vanilla HTML/CSS/JS, no frameworks.</p>
-  </footer>
-
-  <button id="to-top" type="button" aria-label="ページの先頭へ戻る">↑</button>
+  <footer class="wrap"><p>© 2026 Go Itayama</p></footer>
 </body>
-
 </html>
