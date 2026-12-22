@@ -44,20 +44,21 @@ h3 a { color: inherit; }
 .intro { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 88px); padding-block: clamp(36px, 6vw, 80px) 0; }
 .intro-text { display: flex; flex-direction: column; justify-content: space-between; }
 h1 { font-size: clamp(2.9rem, 7vw, 5.6rem); line-height: 1.05; letter-spacing: -.035em; white-space: nowrap; }
-.role { font-size: clamp(1.2rem, 2.2vw, 1.6rem); font-weight: 700; margin-block: 18px 28px; }
+.role { font-size: clamp(1.05rem, 2.2vw, 1.6rem); font-weight: 700; margin-block: 18px 28px; }
 .board { background: var(--plate); }
-.floor { fill: #fff; stroke: var(--line); }
-.hole, .start, .flag { fill: var(--ink); }
-.box { fill: var(--plate); stroke: var(--ink); stroke-width: 2; }
-.box-x { fill: none; stroke: var(--ink); stroke-width: 2; }
-.flag { stroke: var(--ink); stroke-width: 2; }
-.orb { fill: #fff; stroke: var(--ink); stroke-width: 2; }
-.orb-t { font-size: 17px; font-weight: 700; text-anchor: middle; }
+.step-a { fill: #fff; stroke: var(--ink); stroke-width: 2; }
+.step-b { fill: var(--ink); stroke: var(--ink); stroke-width: 2; }
+.step-t-a, .step-t-b { font-size: 14px; text-anchor: middle; }
+.step-t-b { fill: #fff; }
+.count-ok, .count-ng { font-size: 25px; font-weight: 700; text-anchor: middle; fill: var(--blue); }
+.count-ng { fill: var(--red); }
+.axis { font-size: 13px; }
+.axis.end { text-anchor: end; }
 .line-ok, .line-ng { fill: none; }
 .line-ok { stroke: var(--blue); stroke-width: 4; }
-.line-ng { stroke: var(--red); stroke-width: 6; }
+.line-ng { stroke: var(--red); stroke-width: 4; }
 figcaption { font-size: .95rem; line-height: 1.8; margin-top: 14px; }
-.key { margin-top: 10px; }
+.key { margin-block: 10px; }
 .key li { position: relative; padding-left: 42px; }
 .key li::before { content: ""; position: absolute; left: 0; top: .75em; width: 30px; border-top: 5px solid var(--blue); }
 .key .ng::before { border-color: var(--red); }
@@ -74,7 +75,6 @@ figcaption { font-size: .95rem; line-height: 1.8; margin-top: 14px; }
 .case-body dt { font-weight: 700; }
 .case-body dd { max-width: 38em; }
 .case-body dd + dt { margin-top: 12px; }
-.note { border-top: 2px solid var(--ink); padding-top: 24px; max-width: none; }
 
 .bench-score { font-size: 1.7rem; line-height: 1.1; font-weight: 700; }
 .bench-score b { font-size: 4.4rem; letter-spacing: -.04em; }

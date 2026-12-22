@@ -1,6 +1,6 @@
 # portfolio
 
-テスト自動化エンジニア Go Itayama のポートフォリオサイト。
+SET（Software Engineer in Test） Go Itayama のポートフォリオサイト。
 
 https://gzer0-dev.github.io/portfolio/
 
