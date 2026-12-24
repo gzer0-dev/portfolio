@@ -9,13 +9,15 @@
   <meta property="og:description" content="自作のゲームやアプリを検査して見つけた不具合の実例と、公開中の作品。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gzer0-dev.github.io/portfolio/">
-  <meta property="og:image" content="https://gzer0-dev.github.io/portfolio/assets/img/og.png">
+  <meta property="og:image" content="https://gzer0-dev.github.io/portfolio/assets/img/og.png?v=2">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
@@ -32,24 +34,11 @@
 
   <main id="main">
     <section class="intro wrap">
-      <div class="intro-text">
-        <div>
-          <h1>Go Itayama</h1>
-          <p class="role">SET（Software Engineer in Test）</p>
-        </div>
-        <p>SETとして、テスト自動化の基盤全体を担当しています。個人では、ゲームと学習アプリを開発しています。個人で作った物は自分で検査し、見つけた不具合と直し方を記事にしています。</p>
+      <div>
+        <h1>Go Itayama</h1>
+        <p class="role">SET（Software Engineer in Test）</p>
       </div>
-      <figure class="intro-figure">
-        <svg class="board" viewBox="0 0 384 320" role="img" aria-label="2つの処理AとBが値を読んで書く順番を6通り並べた図。結果が2になるのは2通り、1になるのは4通り"><text class="axis" x="24" y="26">処理の順番</text><text class="axis end" x="360" y="26">結果</text><path class="line-ok" d="M24 56H318"/><rect class="step-a" x="24" y="40" width="62" height="32"/><text class="step-t-a" x="55" y="61">A 読む</text><rect class="step-a" x="96" y="40" width="62" height="32"/><text class="step-t-a" x="127" y="61">A 書く</text><rect class="step-b" x="168" y="40" width="62" height="32"/><text class="step-t-b" x="199" y="61">B 読む</text><rect class="step-b" x="240" y="40" width="62" height="32"/><text class="step-t-b" x="271" y="61">B 書く</text><text class="count-ok" x="342" y="65">2</text><path class="line-ok" d="M24 100H318"/><rect class="step-b" x="24" y="84" width="62" height="32"/><text class="step-t-b" x="55" y="105">B 読む</text><rect class="step-b" x="96" y="84" width="62" height="32"/><text class="step-t-b" x="127" y="105">B 書く</text><rect class="step-a" x="168" y="84" width="62" height="32"/><text class="step-t-a" x="199" y="105">A 読む</text><rect class="step-a" x="240" y="84" width="62" height="32"/><text class="step-t-a" x="271" y="105">A 書く</text><text class="count-ok" x="342" y="109">2</text><path class="line-ng" d="M24 144H318"/><rect class="step-a" x="24" y="128" width="62" height="32"/><text class="step-t-a" x="55" y="149">A 読む</text><rect class="step-b" x="96" y="128" width="62" height="32"/><text class="step-t-b" x="127" y="149">B 読む</text><rect class="step-a" x="168" y="128" width="62" height="32"/><text class="step-t-a" x="199" y="149">A 書く</text><rect class="step-b" x="240" y="128" width="62" height="32"/><text class="step-t-b" x="271" y="149">B 書く</text><text class="count-ng" x="342" y="153">1</text><path class="line-ng" d="M24 188H318"/><rect class="step-a" x="24" y="172" width="62" height="32"/><text class="step-t-a" x="55" y="193">A 読む</text><rect class="step-b" x="96" y="172" width="62" height="32"/><text class="step-t-b" x="127" y="193">B 読む</text><rect class="step-b" x="168" y="172" width="62" height="32"/><text class="step-t-b" x="199" y="193">B 書く</text><rect class="step-a" x="240" y="172" width="62" height="32"/><text class="step-t-a" x="271" y="193">A 書く</text><text class="count-ng" x="342" y="197">1</text><path class="line-ng" d="M24 232H318"/><rect class="step-b" x="24" y="216" width="62" height="32"/><text class="step-t-b" x="55" y="237">B 読む</text><rect class="step-a" x="96" y="216" width="62" height="32"/><text class="step-t-a" x="127" y="237">A 読む</text><rect class="step-a" x="168" y="216" width="62" height="32"/><text class="step-t-a" x="199" y="237">A 書く</text><rect class="step-b" x="240" y="216" width="62" height="32"/><text class="step-t-b" x="271" y="237">B 書く</text><text class="count-ng" x="342" y="241">1</text><path class="line-ng" d="M24 276H318"/><rect class="step-b" x="24" y="260" width="62" height="32"/><text class="step-t-b" x="55" y="281">B 読む</text><rect class="step-a" x="96" y="260" width="62" height="32"/><text class="step-t-a" x="127" y="281">A 読む</text><rect class="step-b" x="168" y="260" width="62" height="32"/><text class="step-t-b" x="199" y="281">B 書く</text><rect class="step-a" x="240" y="260" width="62" height="32"/><text class="step-t-a" x="271" y="281">A 書く</text><text class="count-ng" x="342" y="285">1</text></svg>
-        <figcaption>
-          <p>2つの処理AとBが、同じ値を読み、1を足して書き戻します。正しい結果は2ですが、割り込む順番によって片方の更新が消えます。</p>
-          <ul class="key">
-            <li class="ok">正しく2になる順番は、6通りのうち2通り</li>
-            <li class="ng">1になってしまう順番は、6通りのうち4通り</li>
-          </ul>
-          <p class="more">自作の学習サイト<a href="https://gzer0-dev.github.io/formal-methods-explorer/">形式手法のしくみ</a>の最初の題材です。</p>
-        </figcaption>
-      </figure>
+      <p>SETとして、テスト自動化の基盤全体を担当しています。個人では、ゲームと学習アプリを開発しています。個人で作った物は自分で検査し、見つけた不具合と直し方を記事にしています。</p>
     </section>
 
     <section id="talks" class="section wrap split">

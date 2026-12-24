@@ -41,27 +41,9 @@ h3 a { color: inherit; }
 .site-header a:hover { text-decoration: underline 3px var(--blue); }
 
 /* 最初の画面 */
-.intro { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 88px); padding-block: clamp(36px, 6vw, 80px) 0; }
-.intro-text { display: flex; flex-direction: column; justify-content: space-between; }
-h1 { font-size: clamp(2.9rem, 7vw, 5.6rem); line-height: 1.05; letter-spacing: -.035em; white-space: nowrap; }
-.role { font-size: clamp(1.05rem, 2.2vw, 1.6rem); font-weight: 700; margin-block: 18px 28px; }
-.board { background: var(--plate); }
-.step-a { fill: #fff; stroke: var(--ink); stroke-width: 2; }
-.step-b { fill: var(--ink); stroke: var(--ink); stroke-width: 2; }
-.step-t-a, .step-t-b { font-size: 14px; text-anchor: middle; }
-.step-t-b { fill: #fff; }
-.count-ok, .count-ng { font-size: 25px; font-weight: 700; text-anchor: middle; fill: var(--blue); }
-.count-ng { fill: var(--red); }
-.axis { font-size: 13px; }
-.axis.end { text-anchor: end; }
-.line-ok, .line-ng { fill: none; }
-.line-ok { stroke: var(--blue); stroke-width: 4; }
-.line-ng { stroke: var(--red); stroke-width: 4; }
-figcaption { font-size: .95rem; line-height: 1.8; margin-top: 14px; }
-.key { margin-block: 10px; }
-.key li { position: relative; padding-left: 42px; }
-.key li::before { content: ""; position: absolute; left: 0; top: .75em; width: 30px; border-top: 5px solid var(--blue); }
-.key .ng::before { border-color: var(--red); }
+.intro { display: grid; grid-template-columns: 7fr 5fr; align-items: end; gap: 28px clamp(24px, 4vw, 56px); padding-block: clamp(48px, 9vw, 120px) 0; }
+h1 { font-size: clamp(2.9rem, 8vw, 6.4rem); line-height: 1.05; letter-spacing: -.035em; white-space: nowrap; }
+.role { font-size: clamp(1.05rem, 2.2vw, 1.6rem); font-weight: 700; margin-top: 18px; }
 
 .section { padding-top: var(--section); }
 .section-head { margin-bottom: clamp(28px, 4vw, 48px); }
